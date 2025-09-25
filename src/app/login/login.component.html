@@ -1,0 +1,61 @@
+<div class="container-fluid">
+  <div class="row w-100">
+    <div class="col-md-6 d-flex justify-content-center align-items-center">
+      <img
+        src="assets\images\User Management System.jpg"
+        style="height: 100vh"
+      />
+    </div>
+    <div class="col-xl-6 d-flex justify-content-center align-items-center">
+      <mat-card class="example border border-0rounded-3">
+        <h1 class="fs-3 fw-bold mt-3 text-black" style="margin-left: 260px">
+          SignIn form
+        </h1>
+        <br />
+        <mat-card-title class="mt-2"></mat-card-title>
+        <div class="toggle-container">
+          <button
+            class="toggle-btn"
+            [class.active]="isregister"
+            (click)="setMode(false)"
+          >
+            Register
+          </button>
+
+          <button
+            class="toggle-btn"
+            [class.active]="!isregister"
+            (click)="setMode(true)"
+          >
+            Login
+          </button>
+        </div>
+
+        <mat-card-content>
+          <!-- Email -->
+          <mat-form-field class="w-full mb-3" style="width: 100%">
+            <mat-label>Email</mat-label>
+            <input matInput placeholder="Enter email" />
+            <mat-icon matSuffix>email</mat-icon>
+          </mat-form-field>
+          <br />
+
+          <!-- Password -->
+          <mat-form-field class="w-full mb-3" style="width: 100%">
+            <mat-label>Password</mat-label>
+            <input matInput placeholder="Enter password" type="password" />
+            <mat-icon matSuffix>visibility</mat-icon>
+          </mat-form-field>
+
+          <br />
+          <!-- Submit -->
+          <button mat-raised-button color="primary" style="width: 100%">
+            Submit
+          </button>
+          <br />
+          <br />
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,40 @@
+.example {
+  width: 700px;
+  margin-top: 30px;
+  margin-left: 100px;
+  background-color: white;
+}
+.container-fluid {
+  background-color: white;
+  height: 100vh;
+}
+.toggle-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.toggle-btn.left {
+  border-radius: 8px 0 0 8px;
+  border-right: none;
+}
+
+.toggle-btn.right {
+  border-radius: 0 8px 8px 0;
+}
+.toggle-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+/* Active state turns button blue */
+.toggle-btn.active {
+  background-color: #1976d2; /* Blue */
+  color: white;
+  border-color: #1976d2;
+}

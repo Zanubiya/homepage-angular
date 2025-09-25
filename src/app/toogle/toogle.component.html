@@ -1,0 +1,9 @@
+<div class="toggle-container">
+  <button class="toggle-btn" [class.active]="!isLogin" (click)="setMode(false)">
+    Register
+  </button>
+
+  <button class="toggle-btn" [class.active]="isLogin" (click)="setMode(true)">
+    Login
+  </button>
+</div>
